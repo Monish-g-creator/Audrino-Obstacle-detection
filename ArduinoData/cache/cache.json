@@ -1,0 +1,29 @@
+{
+  "files" : [ {
+    "remoteURL" : "https://downloads.arduino.cc/libraries/library_index.json.sig",
+    "localPath" : "C:\\Users\\ADMIN\\Documents\\ArduinoData\\cache\\downloads.arduino.cc\\libraries\\library_index.json.sig",
+    "eTag" : "ba1ff29c0d14a5b46991e157632f1987",
+    "md5" : "MD5:ba1ff29c0d14a5b46991e157632f1987",
+    "createdAt" : "2026-04-19T22:50:56.199",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-04-19T22:50:55.199"
+  }, {
+    "remoteURL" : "https://downloads.arduino.cc/libraries/library_index.json.gz",
+    "localPath" : "C:\\Users\\ADMIN\\Documents\\ArduinoData\\cache\\downloads.arduino.cc\\libraries\\library_index.json.gz",
+    "eTag" : "bd3aafdc1be64fbeca98af38d5391c56",
+    "md5" : "MD5:bd3aafdc1be64fbeca98af38d5391c56",
+    "createdAt" : "2026-04-19T22:50:55.753",
+    "cacheControl" : {
+      "maxAge" : -1,
+      "noCache" : false,
+      "mustRevalidate" : false,
+      "noStore" : false
+    },
+    "expires" : "2026-04-19T22:50:54.753"
+  } ]
+}
